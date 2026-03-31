@@ -1,0 +1,200 @@
+/* ================================================
+   MOVIE APP — STYLES.CSS
+   Netflix-inspired dark theme
+   ================================================ */
+
+/* --- 1. CSS CUSTOM PROPERTIES (Variables) ---
+   Think of these like "nicknames" for colors and
+   values you'll use over and over. Change one
+   value here and it updates everywhere. */
+:root {
+  --red: #e50914;
+  --red-dark: #b20710;
+  --dark: #141414;
+  --dark-2: #1a1a1a;
+  --dark-3: #222222;
+  --card-bg: #1e1e1e;
+  --text-primary: #ffffff;
+  --text-secondary: #a3a3a3;
+  --text-muted: #6b6b6b;
+  --border: #2a2a2a;
+  --star: #f5c518;
+  --font: 'Inter', sans-serif;
+  --radius: 8px;
+  --transition: 0.25s ease;
+}
+
+/* --- 2. RESET & BASE STYLES ---
+   The browser adds some default spacing/styles
+   that we don't want. This removes them cleanly. */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+header{
+   background: linear-gradient(135deg, #5c86d3, #4e6a9a);
+    color: #fff;
+    padding: 50px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 4px 6px rgba(191, 243, 5, 0.2);
+    border-radius: 80px;
+}
+
+header:hover {
+    box-shadow: 0 0 15px rgba(13, 241, 13, 0.3);
+    background: linear-gradient(to right bottom, cyan, #9c029c);
+    filter: blur(20%)
+}
+
+
+
+body {
+  font-family: var(--font);
+  background-color: var(--dark);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* --- 3. IMPORT GOOGLE FONT --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* --- 4. REUSABLE UTILITIES --- */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: var(--font);
+}
+
+/* ================================================
+   NAVBAR
+   ================================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 64px;
+  /* Gradient fades from solid black at top to transparent,
+     so the hero image shows through at the bottom */
+  background: linear-gradient(to bottom, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0) 100%);
+  transition: background var(--transition);
+}
+
+.navbar.scrolled {
+  background: rgba(20, 20, 20, 0.98);
+  backdrop-filter: blur(8px);
+}
+
+.nav-logo {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--red);
+  letter-spacing: -1px;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text-primary);
+}
+
+.nav-menu-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+/*search buttons styling*/
+.search-bar {
+    position: absolute;
+    top: 12%;
+    left: 16%;
+    transform: translate(-50%, -50%);
+    filter: blur(10%);
+    gap: 25px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background: rgba(253, 2, 128, 0.952);
+    color: white;
+    font-size: 16px;
+
+}
+
+.search-bar:hover {
+
+    box-shadow: 0 5px 15px #00ffff80;
+    z-index: 10;
+    color: #2c2825;
+}
+
+.search-button {
+    position: absolute;
+    top: 12%;
+    left: 33%;
+    transform: translate(-50%, -50%);
+    filter: blur(10%);
+    gap: 25px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background: rgba(253, 2, 128, 0.952);
+    color: white;
+    font-size: 16px;
+
+}
+
+.search-button:hover {
+
+    box-shadow: 0 5px 15px #00ffff80;
+    z-index: 10;
+    color: #2c2825;
+}
