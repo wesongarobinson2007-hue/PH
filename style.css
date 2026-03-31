@@ -105,6 +105,7 @@ button {
      so the hero image shows through at the bottom */
   background: linear-gradient(to bottom, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0) 100%);
   transition: background var(--transition);
+ 
 }
 
 .navbar.scrolled {
@@ -131,6 +132,7 @@ button {
   font-weight: 500;
   color: var(--text-secondary);
   transition: color var(--transition);
+  
 }
 
 .nav-links a:hover,
